@@ -17,8 +17,9 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
 * DC motor pump driver
  * circuit that drives the motor speed through PWM
  * https://github.com/jubeschi/Tlaloc/blob/master/images/DC%20Motor%20Driver_schema%20v0.2.png
-* Pump Battery
- * to aliment the DC motor pump
+* Battery
+ * to aliment the DC motor pump (6>V?).
+ * to aliment the IC (5V)
 * Pump
  * low cost water pump
  * prototyping with [RS 360 SH](http://www.robotstorehk.com/motors/doc/rs_360sh.pdf)
