@@ -27,3 +27,6 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
  * to receive pumping orders with speed and duration
 * IC 
  * Arduino nano, mini or just an ATmega328
+
+# References
+http://www.mysensors.org/about/
