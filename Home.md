@@ -18,6 +18,7 @@ Ideally should be able to notify the master module in case of problem with the p
  * to aliment the DC motor pump
 * Pump
  * low cost water pump
+ * prototyping with [RS 360 SH](http://www.robotstorehk.com/motors/doc/rs_360sh.pdf)
 * Wifi comm
  * to receive pumping orders with speed and duration
 * IC 
