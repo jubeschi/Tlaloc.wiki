@@ -11,5 +11,12 @@ It must scale, so low cost and low power.
 
 ## Blocks
 * DC motor pump driver
- * the circuit to drive the motor speed through PWM
-* Battery
+ * circuit that drives the motor speed through PWM
+* Pump Battery
+ * to aliment the DC motor pump
+* Pump
+ * low cost water pump
+* Wifi comm
+ * to receive pumping orders with speed and duration
+* IC 
+ * Arduino nano, mini or just an ATmega328
