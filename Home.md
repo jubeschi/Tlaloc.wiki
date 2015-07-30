@@ -2,13 +2,16 @@ Welcome to the Tlaloc wiki!
 
 # Introduction
 Tlaloc is a project that supports the implementation of a smart irrigation system for spare time gardeners.
+Automate the watering process with control over frequency and amount of water taken from a reservoir.
 
 # Overview
 ![Overview](https://github.com/jubeschi/Tlaloc/blob/master/images/highlight.png)
 
 # Local pumping module
 It must scale, so low cost and low power. Must receive pumping commands through wifi communication. A pumping command should contain speed and duration.
-Ideally should be able to notify the master module in case of problem with the pumping system [Issue#2](https://github.com/jubeschi/Tlaloc/issues/2)
+Ideally should be able to notify the master module in case of problem with the pumping system [Issue#2](https://github.com/jubeschi/Tlaloc/issues/2).
+
+The option to measure the soil moisture has been ruled out due to the cost of a reliable sensor and its added value in the overall project.
 
 ## Blocks
 * DC motor pump driver
