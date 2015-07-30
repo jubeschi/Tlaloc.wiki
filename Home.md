@@ -12,6 +12,7 @@ It must scale, so low cost and low power.
 ## Blocks
 * DC motor pump driver
  * circuit that drives the motor speed through PWM
+ * https://github.com/jubeschi/Tlaloc/blob/master/images/DC%20Motor%20Driver_schema%20v0.2.png
 * Pump Battery
  * to aliment the DC motor pump
 * Pump
