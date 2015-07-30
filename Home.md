@@ -8,7 +8,7 @@ Tlaloc is a project that supports the implementation of a smart irrigation syste
 
 # Local pumping module
 It must scale, so low cost and low power. Must receive pumping commands through wifi communication. A pumping command should contain speed and duration.
-Ideally should be able to notify the master module in case of problem with the pumping system (#2).
+Ideally should be able to notify the master module in case of problem with the pumping system ([#2]).
 
 ## Blocks
 * DC motor pump driver
