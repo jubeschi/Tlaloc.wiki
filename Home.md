@@ -15,8 +15,7 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
 
 ## Blocks
 * DC motor pump driver
- * circuit that drives the motor speed through PWM
- * https://github.com/jubeschi/Tlaloc/blob/master/images/DC%20Motor%20Driver_schema%20v0.2.png
+ * circuit that drives the motor through PWM or with a Relay
 * Battery
  * to aliment the DC motor pump (6>V?).
  * to aliment the IC (5V)
@@ -27,6 +26,11 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
  * to receive pumping orders with speed and duration
 * IC 
  * Arduino nano, mini or just an ATmega328
+
+### Relay module
+* http://www.ebay.com/itm/5V-10A-one-1-Channel-Relay-Module-With-optocoupler-For-PIC-AVR-DSP-ARM-Arduino-/310636242802
+* https://www.ghielectronics.com/downloads/man/20084141716341001RelayX1.pdf
+
 
 # References
 http://www.mysensors.org/about/
