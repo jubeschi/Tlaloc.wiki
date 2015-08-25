@@ -22,8 +22,9 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
 * Pump
  * low cost water pump
  * prototyping with [RS 360 SH](http://www.robotstorehk.com/motors/doc/rs_360sh.pdf)
-* Wifi comm
+* Wireless comm
  * to receive pumping orders with speed and duration
+ * prototyping with [nRF24L01+](http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P)
 * IC 
  * Arduino nano, mini or just an ATmega328
 
@@ -40,3 +41,7 @@ http://www.mysensors.org/about/
 * Power consumption
  * about powering and sleeping a pro mini
 http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/
+
+* Wireless communication
+ * Arduino to RP with nRF
+http://www.homautomation.org/2014/06/11/communicating-from-low-power-arduino-to-raspberry-pi-via-nrf24l01/
