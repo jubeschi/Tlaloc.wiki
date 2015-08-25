@@ -27,13 +27,22 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
  * prototyping with [nRF24L01+](http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P), [(item)](http://www.aliexpress.com/item/10PCS-PCS-LOT-nrf24l01-power-strengthen-edition-2-4g-wireless-module-nrf24l01-module/817000009.html)
 * IC 
  * Arduino nano, mini or just an ATmega328
+ * Sleeps until woken up by the master module with an irrigation order
 
 ### Relay module
 * http://www.ebay.com/itm/5V-10A-one-1-Channel-Relay-Module-With-optocoupler-For-PIC-AVR-DSP-ARM-Arduino-/310636242802
 * https://www.ghielectronics.com/downloads/man/20084141716341001RelayX1.pdf
 
 # Master Module
-TODO
+
+## Blocks
+* Rasperry Pi
+ * Sets the frequency and duration of the irrigation
+ * Wakes up remote modules and send them the irrigation orders (duration)
+* Wireless comm
+  * * Wireless comm
+ * to receive pumping orders with speed and duration
+ * prototyping with [nRF24L01+](http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P), [(item)](http://www.aliexpress.com/item/10PCS-PCS-LOT-nrf24l01-power-strengthen-edition-2-4g-wireless-module-nrf24l01-module/817000009.html)
 
 # References
 http://www.mysensors.org/about/
