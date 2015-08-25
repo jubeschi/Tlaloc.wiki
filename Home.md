@@ -8,7 +8,8 @@ Automate the watering process with control over frequency and amount of water ta
 ![Overview](https://github.com/jubeschi/Tlaloc/blob/master/images/highlight.png)
 
 # Local pumping module
-It must scale, so low cost and low power. Must receive pumping commands through wifi communication. A pumping command should contain speed and duration.
+It must scale, so low cost and low power. Must retrieve pumping commands through wireless communication. A pumping command should contain the duration of the activation of the pump.
+To reduce the power consumption the local module will mostly sleep, and from time to time (~30' or so) poll the master to check and retrieve a pumping order. 
 Ideally should be able to notify the master module in case of problem with the pumping system [Issue#2](https://github.com/jubeschi/Tlaloc/issues/2).
 
 The option to measure the soil moisture has been ruled out due to the cost of a reliable sensor and its added value in the overall project.
@@ -23,7 +24,7 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
  * low cost water pump
  * prototyping with [RS 360 SH](http://www.robotstorehk.com/motors/doc/rs_360sh.pdf)
 * Wireless comm
- * to receive pumping orders with speed and duration
+ * to retrieve pumping orders  (duration)
  * prototyping with [nRF24L01+](http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P), [(item)](http://www.aliexpress.com/item/10PCS-PCS-LOT-nrf24l01-power-strengthen-edition-2-4g-wireless-module-nrf24l01-module/817000009.html)
 * IC 
  * Arduino nano, mini or just an ATmega328
