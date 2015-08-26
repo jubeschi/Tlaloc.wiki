@@ -46,7 +46,7 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
 
 # References
 * General
-http://www.mysensors.org/about/
+  * http://www.mysensors.org/about/
 
 * Power consumption
  * about powering and sleeping a pro mini
