@@ -58,3 +58,5 @@ http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p
 http://www.homautomation.org/2014/06/11/communicating-from-low-power-arduino-to-raspberry-pi-via-nrf24l01/
 
 http://hack.lenotta.com/arduino-raspberry-pi-switching-light-with-nrf24l01/
+
+https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo
