@@ -38,8 +38,8 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
 
 ## Blocks
 * Rasperry Pi
- * Sets the frequency and duration of the irrigation
- * Wakes up remote modules and send them the irrigation orders (duration)
+ * Sets the frequency and duration of the irrigation. Wakes up remote modules and send them the irrigation orders (duration) based on a predefined algorithm that aggregates temperature, humidity and sunlight information.
+ * prototyping with  [Raspberry Pi 1 model B revision 2] (http://pi4j.com/pins/model-b-rev2.html)
 * Wireless comm
  * to receive pumping orders with speed and duration
  * prototyping with [nRF24L01+](http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P), [(item)](http://www.aliexpress.com/item/10PCS-PCS-LOT-nrf24l01-power-strengthen-edition-2-4g-wireless-module-nrf24l01-module/817000009.html)
