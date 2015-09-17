@@ -1,0 +1,1 @@
+This page will host notes concerning the wireless communication between master and slave modules.
