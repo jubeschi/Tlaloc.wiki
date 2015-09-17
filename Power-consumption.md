@@ -1,0 +1,1 @@
+This page will host the notes concerning the power consumption of master and slaves modules.
