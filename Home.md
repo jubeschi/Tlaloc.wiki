@@ -55,6 +55,7 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
 * General
   * http://www.mysensors.org/about/
   * http://www.blynk.cc/ (mobile client development)
+  * A nice instructional video on prototyping something similar: https://www.youtube.com/watch?v=l4GPRTsuHkIAAAA
 
 * Power consumption
  * about powering and sleeping a pro mini
