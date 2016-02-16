@@ -1,6 +1,7 @@
 #Driving the relay
-Here is a good source of info for connecting a relay module to an arduino:
+Here are a few a good sources of info for connecting a relay module to an arduino:
 * http://www.forward.com.au/pfod/HomeAutomation/OnOffAddRelay/index.html
+* https://arduino-info.wikispaces.com/ArduinoPower
 
 #Electric schema
 ![schema pump driver with relay](https://github.com/jubeschi/Tlaloc/blob/master/images/DC%20Motor%20Driver%20schema%20with%20Relay_schem.png)
