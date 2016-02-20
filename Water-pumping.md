@@ -1,3 +1,9 @@
+#The pump
+The pump:
+http://www.amazon.com/uxcell-Uxcell-Pumping-Electric-RS-360SH/dp/B00D82W60O
+And it's motor:
+http://www.robotstorehk.com/motors/doc/rs_360sh.pdf
+
 #Driving the relay
 Here are a few a good sources of info for connecting a relay module to an arduino:
 * http://www.forward.com.au/pfod/HomeAutomation/OnOffAddRelay/index.html
