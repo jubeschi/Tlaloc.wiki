@@ -10,7 +10,7 @@ Automate the watering process with control over frequency and amount of water ta
 # Local pumping module
 It must scale, so low cost and low power. Must retrieve pumping commands through wireless communication. A pumping command should contain the duration of the activation of the pump.
 To reduce the power consumption the local module will mostly sleep, and from time to time poll the master to check and retrieve a pumping order. 
-Ideally should be able to notify the master module in case of problem with the pumping system [Issue#2](https://github.com/jubeschi/Tlaloc/issues/2).
+Ideally should be able to notify the master module in case of problem with the pumping system [Issue#2](https://github.com/jubeschi/Tlaloc/issues/2) or when the water level in the reservoir goes below a certain threshold.
 
 The option to measure the soil moisture has been ruled out due to the cost of a reliable sensor and its added value in the overall project.
 
