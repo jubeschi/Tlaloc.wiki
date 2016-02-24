@@ -10,6 +10,18 @@ The "how much" is a time period of pump activation, hence a simple number of sec
 The master has to keep a list of local modules. Each module, depending on the attached vases, will have a predefined setting. E.g. for module 1 water 10 seconds each day. A simple vector of integer will do the job. Each time the module takes the order and water successfully, it empties his corresponding line in the vector of the master.
 
 #Master logic
+#Initialization: create an empty vector.
+
+##Interface
+int addSlave(): returns the slave number when success, an error code otherwise
+
+int setSlave(int slave, int watering): returns 0 if OK, an error code otherwise
+
+int shouldIwater(int slave): return 0 if no watering, the content of the vector at position slave
+
+int resetAll(): set all the vector to 0
+
+
 
 
 #Retrieving weather forecast
