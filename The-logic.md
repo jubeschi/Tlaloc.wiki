@@ -19,7 +19,7 @@ int setSlave(int slave, int watering): returns 0 if OK, an error code otherwise
 
 int shouldIwater(int slave): returns 0 if no watering, the content of the vector at position slave
 
-void resetAll(): set all the vector to 0
+void resetAllSlaves(): set all the vector entries to 0
 
 
 
