@@ -7,5 +7,11 @@ A command request should be something like "Should I water? If so, how much?".
 
 The "how much" is a time period of pump activation, hence a simple number of seconds. In the simplest form, a command is a integer number: 0 means do nothing, n means activate the pump for n seconds.
 
+The master has to keep a list of local modules. Each module, depending on the attached vases, will have a predefined setting. E.g. for module 1 water 10 seconds each day. A simple vector of integer will do the job. Each time the module takes the order and water successfully, it empties his corresponding line in the vector of the master.
+
+#Master logic
+
+
 #Retrieving weather forecast
 https://developer.forecast.io/
+https://github.com/dvdme/forecastiopy
