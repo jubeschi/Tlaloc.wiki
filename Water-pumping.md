@@ -18,4 +18,6 @@ Here are a few a good sources of info for connecting a relay module to an arduin
 
 #Cables
 
-## https://en.wikipedia.org/wiki/American_wire_gauge#Tables_of_AWG_wire_sizes
+## AWG
+
+https://en.wikipedia.org/wiki/American_wire_gauge#Tables_of_AWG_wire_sizes
