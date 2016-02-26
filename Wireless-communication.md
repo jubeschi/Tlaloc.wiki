@@ -9,5 +9,5 @@ This page will host notes concerning the wireless communication between master a
  * The nrf library 
   * http://tmrh20.github.io/RF24/index.html
 
-and a usage example
+   and a usage example
   * https://www.element14.com/community/community/raspberry-pi/raspberrypi2/blog/2015/04/07/raspberry-pi-2-gpio-usage-with-nrf24l01-arduino
