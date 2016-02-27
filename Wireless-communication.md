@@ -11,3 +11,6 @@ This page will host notes concerning the wireless communication between master a
 
    and a usage example
   * https://www.element14.com/community/community/raspberry-pi/raspberrypi2/blog/2015/04/07/raspberry-pi-2-gpio-usage-with-nrf24l01-arduino
+
+  on the pi we might want to use a python library for simplicity:
+  * https://github.com/jpbarraca/pynrf24
