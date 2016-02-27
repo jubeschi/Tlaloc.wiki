@@ -15,5 +15,8 @@ This page will host notes concerning the wireless communication between master a
   on the pi we might want to use a python library for simplicity:
   * https://github.com/jpbarraca/pynrf24
 
+  or a wrapper of the tnrh20 library:
+  * https://tmrh20.github.io/RF24/Python.html
+
   that seems to need some modifications:
   * https://www.raspberrypi.org/forums/viewtopic.php?f=45&t=85504
