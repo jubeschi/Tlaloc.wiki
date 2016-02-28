@@ -1,4 +1,4 @@
-This page will host notes on the logic used to generates water pumping commands in the master module.
+This page will host notes on the logic used to control master and slave modules.
 
 #The Base
 First of all, to minimize the power consumption, the local modules should mostly sleep with the wireless OFF. From time to time, they wake up and ask for a command to the master. Optimizes power consumption but makes the whole less reactive in terms of time elapsed from giving and executing a command.
