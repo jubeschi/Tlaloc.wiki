@@ -10,6 +10,11 @@ The "how much" is a time period of pump activation, hence a simple number of sec
 The master has to keep a list of local modules. Each module, depending on the attached vases, will have a predefined setting. E.g. for module 1 water 10 seconds each day. A simple vector of integer will do the job. Each time the module takes the order and water successfully, it empties his corresponding line in the vector of the master.
 
 #Master logic
+The master logic runs on a webserver hosted on the pi and powered by [flask](http://flask.pocoo.org/).
+
+The master can be controlled by any web client through a [RESTful API](http://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask).
+
+The master also has to listen for slave requests coming wirelessly on the GPIO pins.
 
 #Initialization
 Create an empty vector.
