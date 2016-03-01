@@ -16,7 +16,7 @@ The master can be controlled by any web client through a [RESTful API](http://bl
 
 A cron job running on the master will take care of resetting the watering command after they have been used.
 
-The master also has to listen for slave requests coming wirelessly on the GPIO pins.
+The master also has to listen for slave requests coming wirelessly on the GPIO pins, probably through [interrupts](http://raspi.tv/2013/how-to-use-interrupts-with-python-on-the-raspberry-pi-and-rpi-gpio-part-3)
 
 #Initialization
 Create an empty vector.
