@@ -17,9 +17,9 @@ The master logic runs on the pi and is made of:
   * An HTTP server powered by [flask](http://flask.pocoo.org/). This is used to control the master with any web 
 any web client through a [RESTful API](http://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask).
 
- * A server that listen on the radio channel to serve slave requests
+  * A server that listen on the radio channel to serve slave requests
 
- * A cron job that takes care of resetting each day the system for a new watering cycle.
+  * A cron job that takes care of resetting each day the system for a new watering cycle.
 
 #Initialization
 Create an empty vector.
