@@ -20,3 +20,6 @@ This page will host notes concerning the wireless communication between master a
 
   that seems to need some modifications:
   * https://www.raspberrypi.org/forums/viewtopic.php?f=45&t=85504
+
+  The RadioHead library though looks much simplet to use:
+  * http://www.airspayce.com/mikem/arduino/RadioHead/index.html
