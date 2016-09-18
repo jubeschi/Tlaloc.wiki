@@ -47,7 +47,7 @@ The option to measure the soil moisture has been ruled out due to the cost of a 
 * Wireless comm
  * to receive pumping orders with speed and duration
  * prototyping with [nRF24L01+](http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P), [(item)](http://www.aliexpress.com/item/10PCS-PCS-LOT-nrf24l01-power-strengthen-edition-2-4g-wireless-module-nrf24l01-module/817000009.html)
-  * [Development library] (http://tmrh20.github.io/RF24/)
+  * [Development library] https://github.com/jubeschi/Tlaloc/wiki/Wireless-communication
 
 ---
 
