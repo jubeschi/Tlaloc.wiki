@@ -24,6 +24,7 @@ This page will host notes concerning the wireless communication between master a
 
   The RadioHead library though looks much simplet to use:
   * http://www.airspayce.com/mikem/arduino/RadioHead/index.html
-  * BMC2835 library: http://www.airspayce.com/mikem/bcm2835/
+  * BMC2835 library mist be installed: http://www.airspayce.com/mikem/bcm2835/
+  * Example for the PI: http://www.airspayce.com/mikem/arduino/RadioHead/RasPiRH_8cpp-example.html
   * Python wrapper: https://github.com/exmorse/pyRadioHeadNRF24
 
